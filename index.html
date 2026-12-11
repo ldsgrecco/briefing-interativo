@@ -1,0 +1,141 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Briefing Demonstrativo | ldsgreccoIA</title><style>
+*{box-sizing:border-box}body{margin:0;background:#FFF8DB;color:#493525;font:16px 'Trebuchet MS',sans-serif}header{background:#F1E5D2;color:#493525;padding:24px max(20px,calc((100% - 900px)/2));}header small{color:#805535}main{max-width:900px;margin:auto;padding:20px}h1{font-size:27px;margin:12px 0}h2{font-size:23px}p{line-height:1.5}button,select,textarea,input{font:inherit}button{background:#805535;color:white;border:0;border-radius:8px;padding:12px 16px;cursor:pointer}button:disabled{opacity:.4}button.secondary{background:white;color:#805535;border:1px solid #805535}select,textarea{width:100%;padding:12px;border:1px solid #CBA477;border-radius:8px;background:white;color:#493525}textarea{min-height:85px;resize:vertical}fieldset{border:0;padding:0;margin:0 0 24px}legend{font-weight:bold;margin-bottom:10px;line-height:1.4}label.option{display:flex;gap:10px;align-items:center;padding:8px 0}input[type=checkbox],input[type=radio]{width:20px;height:20px;accent-color:#805535}progress{width:100%;height:12px;accent-color:#805535}.panel{background:#FFFDF1;padding:clamp(16px,4vw,32px);border-radius:14px;border:1px solid #E3CBAA;margin:18px 0}.nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}.muted{font-size:14px;color:#69523E}.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.swatches button{width:44px;height:44px;border:2px solid #777;padding:0}.swatches button[aria-pressed=true]{outline:3px solid #805535;outline-offset:2px}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #579DAF;outline-offset:2px}#review p{white-space:pre-wrap;overflow-wrap:anywhere}@media print{header,.controls,.nav,#questions{display:none!important}#review{display:block!important}body{background:white}}
+
+header{border-bottom:5px solid #83B5A3}header h1{font-family:Georgia,serif;font-weight:normal;color:#805535}h2{font-family:Georgia,serif;color:#805535;font-weight:normal} .controls:first-of-type{background:#E5EDDC;border-radius:12px;padding:16px} .panel.controls{background:#F1E5D2} .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:12px} .swatch-tile{display:flex;flex-direction:column;gap:5px;font-size:12px;color:#493525} .swatches button{width:100%;height:48px;border:1px solid #805535} .nav button.secondary{background:#E5EDDC} progress{accent-color:#805535} #status{border-left:3px solid #579DAF;padding-left:10px} fieldset{border-bottom:1px solid #E3CBAA;padding-bottom:18px} @media print{body{background:white}.panel{background:white}}
+</style><style id="layout-v61">
+@media screen {
+header{padding:12px 24px}
+header h1{margin:5px 0;font-size:25px}
+main{max-width:none;margin-left:285px;padding:16px 24px}
+main>p{margin:0 0 12px;font-size:14px}
+.panel{padding:20px;margin:12px 0}
+.controls:first-of-type{padding:12px}
+#status,#count{margin:5px 0}
+#questions:not([hidden]){
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:16px 24px
+}
+#questions h2{grid-column:1/-1;margin:0 0 8px}
+fieldset{min-width:0;margin:0;padding-bottom:12px}
+legend{margin-bottom:6px}
+textarea{min-height:58px;padding:9px}
+label.option{padding:4px 0}
+#questions fieldset:has(.swatches){grid-column:1/-1}
+#questions fieldset button.secondary{font-size:12px;padding:6px 10px}
+#sidebar{
+position:fixed;left:0;top:0;bottom:0;
+width:265px;background:#E5EDDC;
+padding:16px;overflow-y:auto;
+border-right:1px solid #C4D3B8
+}
+body>header{margin-left:285px}
+#sidebar button{
+display:block;width:100%;text-align:left;
+background:transparent;color:#493525;
+font-size:13px;padding:9px;margin:3px 0
+}
+#sidebar button.active{background:#C4D3B8;font-weight:bold;border-left:4px solid #579DAF}
+#fullscreen{position:absolute;right:20px;top:12px;font-size:12px}
+}
+@media screen and (max-width:900px){
+#sidebar{display:none}
+body>header,main{margin-left:0}
+main{padding:12px}
+#questions:not([hidden]){grid-template-columns:1fr}
+header{padding:12px}
+header h1{font-size:22px;padding-right:60px}
+#fullscreen{position:static;margin-top:8px}
+}
+@media print{
+#sidebar,#fullscreen{display:none!important}
+}
+</style><header><strong>ldsgreccoIA</strong><br><small>Muito além de um site.</small><h1>Demonstração — Psicanálise e Literatura</h1>Briefing de identidade e presença digital · Paleta 6.0 | Layout 6.3.1</header><main><p>DEMONSTRAÇÃO DE PORTFÓLIO — Utilize somente dados fictícios. Responda no seu ritmo. Não há respostas obrigatórias; use “A definir” quando necessário. Não inclua dados de pacientes, senhas ou informações confidenciais.</p><div class="controls"><p id="status" role="status" class="muted"></p><progress id="progress" max="100" value="0"></progress><p id="count" class="muted"></p><label for="jump">Escolher etapa</label><select id="jump"></select></div><section class="panel" id="questions"></section><section class="panel" id="review" hidden></section><div class="nav"><button id="prev" class="secondary">Anterior</button><button id="next">Próxima etapa</button></div><div class="panel controls"><p><strong>Guardar e compartilhar</strong></p><p class="muted">O salvamento automático funciona neste navegador, se o armazenamento local estiver disponível. Exporte um backup para continuar em outro aparelho. Nenhuma resposta é enviada automaticamente.</p><div class="nav"><button id="export">Exportar backup</button><button id="report" class="secondary">Baixar respostas (.txt)</button><button id="import" class="secondary">Importar backup</button><button id="print" class="secondary">Imprimir / PDF</button></div><input id="file" type="file" accept=".json,application/json" hidden></div></main><script>
+const paletteNames={"#F1E5D2": "Creme", "#E3CBAA": "Areia", "#CBA477": "Caramelo suave", "#AD7847": "Caramelo", "#A16B45": "Caramelo tostado", "#FFF8DB": "Amarelo baunilha", "#FFF4C2": "Amarelo manteiga", "#F5E3A0": "Amarelo pastel", "#E5EDDC": "Verde pastel claro", "#C4D3B8": "Verde pastel", "#65C6B9": "Turquesa suave", "#83B5A3": "Esmeralda suave", "#579DAF": "Azul turquesa"};const sections=[["Conhecendo você", [["Nome completo"], ["Nome profissional na psicanálise"], ["Nome literário ou pseudônimo"], ["Como gostaria de ser apresentada?"], ["Descreva sua personalidade em cinco palavras"], ["Quais são seus valores fundamentais?"], ["O que considera mais importante em sua trajetória?"], ["Frase, pensamento ou poema próprio que represente sua essência"], ["Principais inspirações pessoais, profissionais e literárias"], ["Como relaciona psicanálise e literatura?"], ["Como deseja que visitantes se sintam?"]]], ["Identidade e posicionamento", [["Qual destaque deseja para cada atividade?", "Igual importância", "Psicanálise em destaque", "Literatura em destaque", "A definir"], ["Deseja dois caminhos de navegação na página inicial?", "Sim", "Não", "A definir"], ["Marca pessoal ou nome comercial?"], ["Identidade visual única ou variações por área?", "Única", "Variações", "A definir"], ["Mensagem central das duas atividades"], ["Seus diferenciais"], ["Como deseja ser reconhecida daqui a cinco anos?"]]], ["Identidade visual", [["Cores preferidas", "cores"], ["Cores que não deseja"], ["Deseja cores diferentes por área?", "Sim", "Não", "A definir"], ["Estilos visuais", "multi", "Acolhedor", "Sofisticado", "Minimalista", "Natural", "Clássico", "Artístico", "Romântico", "Contemporâneo", "Vintage"], ["Sensações desejadas", "multi", "Acolhimento", "Confiança", "Serenidade", "Segurança", "Sensibilidade", "Profissionalismo", "Criatividade", "Inspiração", "Introspecção", "Liberdade", "Humanização"], ["Fundos", "Claros", "Escuros", "Combinação", "A definir"], ["Estilo de letras", "Clássicas", "Modernas", "Delicadas", "Manuscritas", "Artísticas", "Combinação"], ["Elementos visuais", "multi", "Flores", "Natureza", "Paisagens", "Livros", "Papel", "Penas", "Abstratos", "Ambientes acolhedores", "Arte", "Fotografias"], ["Símbolos especiais"], ["Já possui logotipo ou assinatura artística?"], ["Deseja novo logotipo?", "Sim", "Não", "A definir"], ["Deseja usar assinatura manuscrita?", "Sim", "Não", "A definir"], ["Presença visual", "Discreta", "Artística", "A definir"], ["Referências visuais (links ou descrições)"]]], ["Psicanálise — formação", [["Instituição de formação"], ["Nome oficial da formação e data de conclusão"], ["Outras formações"], ["Cursos e especializações"], ["Associações profissionais"], ["Motivação para escolher a psicanálise"], ["Abordagem psicanalítica"], ["Autores que influenciam sua atuação"], ["Como acolhe e escuta as pessoas?"], ["Como explicaria a psicanálise?"], ["Deseja apresentar sua trajetória de formação?", "Sim", "Não", "A definir"], ["Deseja divulgar certificados e qualificações?", "Sim", "Não", "A definir"], ["Deseja publicar reflexões sobre psicanálise?", "Sim", "Não", "A definir"]]], ["Psicanálise — público", [["Público que pretende atender, conforme sua formação", "multi", "Adultos", "Adolescentes", "Idosos", "Mulheres", "Homens", "Casais", "Outros"], ["Público prioritário"], ["Temas de atuação", "multi", "Autoconhecimento", "Autoestima", "Relacionamentos", "Ansiedade", "Luto", "Conflitos familiares", "Solidão", "Transições de vida", "Envelhecimento", "Questões emocionais", "Outros"], ["Públicos ou situações que não pretende atender"], ["Como orientar pessoas fora do seu campo de atuação?"], ["Expectativas para o início da atividade"], ["Deseja perguntas frequentes?", "Sim", "Não", "A definir"]]], ["Psicanálise — atendimento", [["Modalidade", "Presencial", "Online", "Ambos", "A definir"], ["Cidade de atendimento presencial"], ["Possui consultório?"], ["Deseja divulgar fotos do consultório?", "Sim", "Não", "A definir"], ["Dias e horários"], ["Duração das sessões"], ["Divulgação de valores", "No site", "Individualmente", "A definir"], ["Formas de pagamento"], ["Deseja conversa inicial?", "Sim", "Não", "A definir"], ["Canais de solicitação", "multi", "WhatsApp", "Telefone", "E-mail", "Formulário", "Agenda digital"], ["Organização da agenda", "Manual", "Digital", "A definir"], ["Solicitação de horários pelo site?", "Sim", "Não", "A definir"], ["Lembretes automáticos?", "Sim", "Não", "A definir"], ["Respostas automáticas administrativas?", "Sim", "Não", "A definir"], ["Regras de cancelamento e reagendamento"], ["Painel de agenda?", "Sim", "Não", "A definir"]]], ["Literatura — trajetória", [["Quando começou a escrever?"], ["O que despertou seu interesse?"], ["Seu estilo de escrita"], ["Gêneros", "multi", "Poesia", "Contos", "Crônicas", "Romance", "Ensaios", "Reflexões", "Literatura infantil", "Outros"], ["Temas das obras"], ["Influências literárias"], ["Pseudônimo"], ["Como deseja ser apresentada aos leitores?"], ["Público atual"], ["Novos públicos desejados"], ["Concursos, saraus, feiras e eventos"], ["Premiações e coletâneas"], ["Publicações em revistas, jornais ou blogs"], ["Deseja apresentar sua trajetória?", "Sim", "Não", "A definir"], ["Deseja compartilhar seu processo criativo?", "Sim", "Não", "A definir"], ["Entrevistas e reportagens a divulgar"], ["Poema ou texto para a página inicial"]]], ["Literatura — obras", [["Obras publicadas"], ["Obras em desenvolvimento"], ["Textos inéditos para publicação futura"], ["Formatos", "multi", "Livro físico", "E-book", "Audiolivro", "PDF", "Publicações individuais", "Outros"], ["Publicação independente ou por editoras?"], ["Possui capas, fotos e sinopses?"], ["ISBN e informações editoriais"], ["Página individual por obra?", "Sim", "Não", "A definir"], ["Trechos gratuitos?", "Sim", "Não", "A definir"], ["Poemas completos gratuitos?", "Sim", "Não", "A definir"], ["Conteúdos exclusivos para venda"], ["Avaliações autorizadas de leitores?", "Sim", "Não", "A definir"], ["Divulgação antecipada de obras?", "Sim", "Não", "A definir"], ["Seção de lançamentos?", "Sim", "Não", "A definir"], ["Vídeos ou áudios declamando poemas?", "Sim", "Não", "A definir"], ["Poemas narrados com sua voz?", "Sim", "Não", "A definir"], ["Conteúdos multimídia respeitando direitos autorais?", "Sim", "Não", "A definir"]]], ["Literatura — vendas", [["Obras para comercialização inicial"], ["Preços definidos"], ["Canais atuais", "multi", "Amazon", "Clube de Autores", "Uiclap", "Editoras", "Livrarias", "Redes sociais", "Venda direta", "Ainda não comercializo", "Outros"], ["Modelo de venda", "WhatsApp", "Links externos", "Loja própria", "Combinação", "A definir"], ["Pagamentos", "multi", "PIX", "Cartão", "Boleto", "Outros"], ["Compra de livros físicos pelo site?", "Sim", "Não", "A definir"], ["Entrega automática de e-books?", "Sim", "Não", "A definir"], ["Estoque próprio?", "Sim", "Não", "A definir"], ["Responsável por armazenamento e envio"], ["Cálculo automático de frete?", "Sim", "Não", "A definir"], ["Regiões de venda"], ["Exemplares autografados?", "Sim", "Não", "A definir"], ["Dedicatórias personalizadas?", "Sim", "Não", "A definir"], ["Conjuntos e edições especiais?", "Sim", "Não", "A definir"], ["Promoções e cupons?", "Sim", "Não", "A definir"], ["Pré-vendas?", "Sim", "Não", "A definir"], ["Encomendas de textos personalizados?", "Sim", "Não", "A definir"], ["Outros produtos literários"], ["Painel de pedidos, pagamentos e estoque?", "Sim", "Não", "A definir"], ["Trocas, devoluções e atendimento aos compradores"], ["Restrições contratuais de editoras ou plataformas"]]], ["Relacionamento com leitores", [["Blog ou espaço literário?", "Sim", "Não", "A definir"], ["Frequência de publicação"], ["Poema da semana?", "Sim", "Não", "A definir"], ["Mensagens de leitores?", "Sim", "Não", "A definir"], ["Comentários moderados?", "Sim", "Não", "A definir"], ["Lista de leitores por e-mail?", "Sim", "Não", "A definir"], ["Envio periódico de novidades?", "Sim", "Não", "A definir"], ["Clube de leitura?", "Sim", "Não", "A definir"], ["Encontros literários?", "Sim", "Não", "A definir"], ["Agenda de eventos?", "Sim", "Não", "A definir"], ["Oficinas de escrita?", "Sim", "Não", "A definir"], ["Convites para palestras e entrevistas?", "Sim", "Não", "A definir"], ["Canal para imprensa e parceiros?", "Sim", "Não", "A definir"], ["Material de apresentação para imprensa?", "Sim", "Não", "A definir"]]], ["Fotografias e comunicação", [["Possui fotografias profissionais?"], ["Deseja aparecer na página inicial?", "Sim", "Não", "A definir"], ["Fotos diferentes por atividade?", "Sim", "Não", "A definir"], ["Autoriza fotos selecionadas por você?", "Sim", "Não", "A definir"], ["Deseja sessão fotográfica?", "Sim", "Não", "A definir"], ["Vídeo de apresentação psicanalítica?", "Sim", "Não", "A definir"], ["Vídeo de apresentação literária?", "Sim", "Não", "A definir"], ["Tom de comunicação", "Formal", "Acolhedor", "Poético", "Objetivo", "Combinação"], ["Escreverá os textos ou deseja auxílio?"], ["Deseja revisar todos os textos?", "Sim", "Não", "A definir"], ["Autoriza IA como apoio institucional mediante aprovação?", "Sim", "Não", "A definir"], ["Restrições de IA na produção literária"]]], ["Estrutura do site", [["Seções desejadas", "multi", "Início", "Sobre mim", "Trajetória", "Contato", "Formação", "O que é psicanálise", "Como funciona a sessão", "Áreas de atuação", "Atendimento", "FAQ", "Agendamento", "Localização", "Trajetória literária", "Obras", "Poesias", "Crônicas", "Lançamentos", "Loja", "Eventos", "Áudios e vídeos", "Espaço do leitor"], ["Menus próprios por área?", "Sim", "Não", "A definir"], ["Busca de poemas e obras?", "Sim", "Não", "A definir"], ["Organização por temas, categorias ou datas?"], ["Recursos adicionais de acessibilidade?", "Sim", "Não", "A definir"], ["Outros idiomas futuramente?"], ["Funcionalidades de outros sites que admira"]]], ["Contato e divulgação", [["Canais atuais de contato"], ["WhatsApp profissional?"], ["WhatsApp único ou separado por atividade?", "Único", "Separado", "A definir"], ["Redes sociais", "multi", "Instagram", "Facebook", "TikTok", "YouTube", "LinkedIn", "Outras"], ["Perfis distintos por atividade?", "Sim", "Não", "A definir"], ["E-mail profissional"], ["E-mails específicos por atividade?", "Sim", "Não", "A definir"], ["Endereço desejado para o site"], ["Deseja aparecer no Google por psicanálise?", "Sim", "Não", "A definir"], ["Deseja aparecer no Google por nome e obras?", "Sim", "Não", "A definir"], ["Cartão digital com QR Code?", "Sim", "Não", "A definir"], ["Cartões diferentes por atividade?", "Sim", "Não", "A definir"], ["QR Codes para obras?", "Sim", "Não", "A definir"], ["Campanhas nas redes sociais?", "Sim", "Não", "A definir"], ["Indicadores de visitas, contatos e vendas?", "Sim", "Não", "A definir"]]], ["Ética, privacidade e direitos", [["Informações pessoais que não deseja divulgar"], ["Informações profissionais autorizadas"], ["Orientações éticas da instituição ou associação"], ["Informações sobre sigilo e confidencialidade"], ["Orientação para emergências (o site não é serviço emergencial)"], ["Expressões ou abordagens a evitar"], ["Necessidades de separação de dados clínicos e comerciais (a separação será obrigatória)"], ["Direitos e autorizações sobre obras, capas e imagens"], ["Condições de reprodução de textos"], ["Autoriza trechos nas redes sociais com autoria?", "Sim", "Não", "A definir"], ["Marca-d’água ou assinatura visual?", "Sim", "Não", "A definir"], ["Preferências para avisos de direitos, privacidade e compra (avisos legais aplicáveis serão incluídos)"], ["Materiais que exigem autorização expressa"]]], ["Administração e autonomia", [["Deseja atualizar conteúdos pessoalmente?", "Sim", "Não", "A definir"], ["Atividades que deseja administrar", "multi", "Poemas", "Artigos", "Obras", "Preços", "Fotos", "Eventos", "Agenda", "Vendas", "Mensagens"], ["Painel acessível pelo celular?", "Sim", "Não", "A definir"], ["Notificações de solicitações de atendimento?", "Sim", "Não", "A definir"], ["Notificações de compras e leitores?", "Sim", "Não", "A definir"], ["Relatórios periódicos?", "Sim", "Não", "A definir"], ["Deseja treinamento?", "Sim", "Não", "A definir"], ["Atualizações próprias ou suporte permanente?"]]], ["Prioridades e futuro", [["Objetivo principal da psicanálise"], ["Objetivo principal da literatura"], ["Prioridade atual", "Psicanálise", "Literatura", "Ambas"], ["Funcionalidades indispensáveis no lançamento"], ["Funcionalidades futuras"], ["Funcionalidades que não deseja"], ["Data desejada de lançamento"], ["Orçamento para despesas externas"], ["Visão futura da psicanálise"], ["Visão futura da literatura"], ["O que definirá o sucesso do site?"], ["Descreva seu site ideal"], ["Espaço livre para ideias e sonhos"]]]]; const key='portfolio-briefing-demo-v1';let answers={},step=0;const $=id=>document.getElementById(id);let total=sections.reduce((n,s)=>n+s[1].length,0);const valid=(v)=>Array.isArray(v)?v.length>0:typeof v==='string'&&v.trim().length>0;function save(){try{localStorage.setItem(key,JSON.stringify({answers,step}));$('status').textContent='Salvo neste navegador às '+new Date().toLocaleTimeString('pt-BR');}catch(e){$('status').textContent='Armazenamento indisponível. Exporte um backup antes de fechar.'}update()}function update(){let n=Object.values(answers).filter(valid).length;$('progress').value=n/total*100;$('count').textContent=n+' de '+total+' perguntas respondidas · '+Math.round(n/total*100)+'%'}try{let old=JSON.parse(localStorage.getItem(key)||'null');if(old){answers=old.answers||{};step=0}}catch(e){}sections.forEach((s,i)=>$('jump').add(new Option((i+1)+' — '+s[0],i)));$('jump').add(new Option('Revisão final',sections.length));function el(tag,text){let e=document.createElement(tag);if(text)e.textContent=text;return e}function set(k,v){answers[k]=v;save()}function render(){ $('jump').value=step;$('questions').hidden=step===sections.length;$('review').hidden=step!==sections.length;$('prev').disabled=step===0;$('next').disabled=step===sections.length;$('next').textContent=step===sections.length-1?'Revisar respostas':'Próxima etapa';if(step===sections.length){review();save();return}let root=$('questions');root.replaceChildren(el('h2',(step+1)+' / '+sections.length+' — '+sections[step][0]));let offset=sections.slice(0,step).reduce((n,s)=>n+s[1].length,0);sections[step][1].forEach((q,i)=>{let k=step+'-'+i,f=el('fieldset'),legend=el('legend',(offset+i+1)+'. '+q[0]);f.append(legend);let options=q.slice(1),multi=options[0]==='multi';if(multi)options=options.slice(1);if(options[0]==='cores'){let sw=el('div');sw.className='swatches';let t=el('textarea');t.value=answers[k]||'';t.id='campo-'+k;t.name=k;t.setAttribute('aria-label',q[0]);t.placeholder='Escolha cores ou descreva suas preferências';["#F1E5D2", "#E3CBAA", "#CBA477", "#AD7847", "#A16B45", "#FFF8DB", "#FFF4C2", "#F5E3A0", "#E5EDDC", "#C4D3B8", "#65C6B9", "#83B5A3", "#579DAF"].forEach(c=>{let b=el('button');b.style.background=c;b.title=paletteNames[c]+" · "+c;b.setAttribute('aria-label',paletteNames[c]+' '+c);b.setAttribute('aria-pressed',String(t.value.includes(c)));b.onclick=()=>{let a=t.value.split(/,\s*/).filter(Boolean);a=a.includes(c)?a.filter(x=>x!==c):[...a,c];t.value=a.join(', ');set(k,t.value);b.setAttribute('aria-pressed',String(a.includes(c)))};let tile=el("div");tile.className="swatch-tile";tile.append(b,el("span",paletteNames[c]));sw.append(tile)});t.oninput=()=>set(k,t.value);f.append(sw,t)}else if(options.length){if(!options.includes('A definir'))options.push('A definir');options.forEach(o=>{let l=el('label');l.className='option';let inp=el('input');inp.type=multi?'checkbox':'radio';inp.name=k;inp.value=o;inp.checked=multi?(answers[k]||[]).includes(o):answers[k]===o;inp.onchange=()=>{if(multi){let a=[...f.querySelectorAll('input:checked')].map(x=>x.value);if(o==='A definir'&&inp.checked)a=[o];else if(inp.checked)a=a.filter(x=>x!=='A definir');f.querySelectorAll('input').forEach(x=>x.checked=a.includes(x.value));set(k,a)}else set(k,o)};l.append(inp,document.createTextNode(o));f.append(l)});let clear=el('button','Limpar resposta');clear.className='secondary';clear.onclick=()=>{delete answers[k];render()};f.append(clear)}else{let t=el('textarea');t.value=answers[k]||'';t.placeholder='Escreva sua resposta';t.id='campo-'+k;t.name=k;t.setAttribute('aria-label',q[0]);t.oninput=()=>set(k,t.value);f.append(t)}root.append(f)});save()}function review(){let r=$('review');r.replaceChildren(el('h2','Revisão das respostas'));sections.forEach((s,i)=>{r.append(el('h3',s[0]));s[1].forEach((q,j)=>{let p=el('p');p.append(el('strong',q[0]),document.createElement('br'),document.createTextNode(valid(answers[i+'-'+j])?String(answers[i+'-'+j]):'Não respondida'));r.append(p)})})}function go(n){step=n;render();window.scrollTo(0,0)}$('jump').onchange=e=>go(Number(e.target.value));$('prev').onclick=()=>go(step-1);$('next').onclick=()=>go(step+1);function download(name,content,type){let u=URL.createObjectURL(new Blob([content],{type}));let a=el('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}$('export').onclick=()=>download('Demo_backup.json',JSON.stringify({version:101,answers,step},null,2),'application/json');$('report').onclick=()=>download('Demo_respostas.txt','BRIEFING DEMONSTRATIVO\n\n'+sections.map((s,i)=>s[0]+'\n'+s[1].map((q,j)=>q[0]+'\n'+(valid(answers[i+'-'+j])?String(answers[i+'-'+j]):'Não respondida')).join('\n\n')).join('\n\n----------------\n\n'),'text/plain;charset=utf-8');$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let d=JSON.parse(await e.target.files[0].text());if(d.version!==101||!d.answers||typeof d.answers!=='object')throw Error();let clean={};sections.forEach((s,i)=>s[1].forEach((q,j)=>{let k=i+'-'+j,v=d.answers[k];if(q[1]==='multi'&&Array.isArray(v))clean[k]=v.filter(x=>typeof x==='string'&&q.slice(2).concat('A definir').includes(x));else if(q[1]!=='multi'&&typeof v==='string')clean[k]=v}));if(confirm('Substituir as respostas atuais pelo backup?')){answers=clean;go(Math.max(0,Math.min(sections.length,Math.floor(Number(d.step)||0))))}}catch(e){alert('Backup inválido ou incompatível.')}e.target.value=''};$('print').onclick=()=>{go(sections.length);window.print()};render();</script><script id="navigation-v61">
+const sidebar = document.createElement('aside');
+sidebar.id = 'sidebar';
+sidebar.append(el('h2','Cibeli'));
+sidebar.append(el('p','Question\u00e1rio digital'));
+const sideButtons = [];
+sections.forEach((s,i)=>{
+ const b=el('button',String(i+1).padStart(2,'0')+' - '+s[0]);
+ b.onclick=()=>go(i);
+ sidebar.append(b);
+ sideButtons.push(b);
+});
+const rev=el('button','Revis\u00e3o final');
+rev.onclick=()=>go(sections.length);
+sidebar.append(rev);
+sideButtons.push(rev);
+document.body.prepend(sidebar);
+const full=el('button','Tela cheia');
+full.id='fullscreen';
+full.onclick=async()=>{
+ try{
+ if(document.fullscreenElement) await document.exitFullscreen();
+ else await document.documentElement.requestFullscreen();
+ }catch(e){alert('Tela cheia indisponivel neste navegador.')}
+};
+document.querySelector('header').append(full);
+document.addEventListener('fullscreenchange',()=>{
+ full.textContent=document.fullscreenElement?'Sair da tela cheia':'Tela cheia';
+});
+function syncSidebar(){
+ sideButtons.forEach((b,i)=>b.classList.toggle('active',i===step));
+}
+new MutationObserver(syncSidebar).observe($('questions'),{childList:true});
+new MutationObserver(syncSidebar).observe($('review'),{attributes:true});
+syncSidebar();
+</script><style id="layout-v62">
+@media screen {
+header{padding:8px 24px}
+header h1{font-size:23px;margin:3px 0}
+header small{font-size:12px}
+main{padding-top:10px}
+main>p{font-size:13px;margin-bottom:8px}
+.controls:first-of-type{padding:8px 12px}
+#status,#count{font-size:12px;margin:3px 0}
+progress{height:9px;accent-color:#579DAF}
+#sidebar{padding:12px 16px}
+#sidebar h2{margin:8px 0}
+#sidebar p{margin:8px 0}
+#sidebar button{padding:7px 9px;margin:2px 0}
+#questions{gap:10px 20px!important;padding:16px}
+#questions h2{margin-bottom:4px}
+fieldset{padding-bottom:8px}
+textarea{min-height:48px}
+#questions input[type=text]{
+width:100%;padding:9px;
+border:1px solid #CBA477;
+border-radius:8px;background:white;color:#493525
+}
+main>.nav{
+position:sticky;bottom:0;z-index:10;
+background:#F1E5D2;padding:10px;
+border:1px solid #E3CBAA;border-radius:8px
+}
+}
+@media screen and (min-width:901px){
+label[for=jump],#jump{display:none}
+}
+</style><script id="fields-v62">
+function compactFields(){
+ if(step!==0)return;
+ const fields=$('questions').querySelectorAll('fieldset');
+ [0,1,2,4].forEach(i=>{
+  const t=fields[i]?.querySelector('textarea');
+  if(!t)return;
+  const inp=document.createElement('input');
+  inp.type='text';
+  inp.id=t.id;inp.name=t.name;inp.value=t.value;
+  inp.placeholder=t.placeholder;
+  inp.setAttribute('aria-label',t.getAttribute('aria-label'));
+  inp.oninput=()=>set('0-'+i,inp.value);
+  t.replaceWith(inp);
+ });
+}
+new MutationObserver(compactFields).observe(
+ $('questions'),{childList:true}
+);
+compactFields();
+</script></html>
